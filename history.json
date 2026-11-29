@@ -1,6 +1,10 @@
 {
  "manager": [
   {
+   "time": "2026-11-29T02:58:16.741773+01:00",
+   "text": "Guten Morgen, Sir. Dein Kanal steht bei 896 Aufrufen, heute kamen 0 dazu. Bis zum Stand von gestern fehlen noch 190. Heute ist noch kein Short online gegangen. Stärkstes der letzten Videos: „GTA 6 Car Keys: Randy's Mission Steps“ mit 578 Aufrufen. Der MSCI World bewegt sich seitwärts: +0,00 % auf 127,20 €."
+  },
+  {
    "time": "2026-11-28T21:51:57.264990+01:00",
    "text": "Guten Abend, Sir. Dein Kanal steht bei 896 Aufrufen, heute kamen 190 dazu. Das liegt schon über gestern. Heute ist noch kein Short online gegangen. Stärkstes der letzten Videos: „GTA 6 Car Keys: Randy's Mission Steps“ mit 566 Aufrufen. Der MSCI World bewegt sich seitwärts: +0,00 % auf 127,20 €."
   },
@@ -91,10 +95,6 @@
   {
    "time": "2026-11-21T11:08:51.800765+01:00",
    "text": "Guten Tag, Sir. Dein Kanal steht bei 260 Aufrufen, heute kamen 5 dazu. Heute ist 1 Short online gegangen. Stärkstes der letzten Videos: „GTA 6 Ray Traced Shadows: PS5 vs Xbox Explained“ mit 74 Aufrufen. Der MSCI World bewegt sich seitwärts: +0,01 % auf 122,72 €."
-  },
-  {
-   "time": "2026-11-21T03:07:28.888457+01:00",
-   "text": "Guten Morgen, Sir. Dein Kanal steht bei 255 Aufrufen, heute kamen 0 dazu. Heute ist 1 Short online gegangen. Stärkstes der letzten Videos: „GTA 6 Ray Traced Shadows: PS5 vs Xbox Explained“ mit 74 Aufrufen. Der MSCI World gibt nach: -3,21 % auf 122,72 €."
   }
  ],
  "views": {
@@ -132,6 +132,10 @@
   },
   "2026-11-28": {
    "first": 706,
+   "last": 896
+  },
+  "2026-11-29": {
+   "first": 896,
    "last": 896
   }
  }
