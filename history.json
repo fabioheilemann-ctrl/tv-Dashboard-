@@ -1,6 +1,10 @@
 {
  "manager": [
   {
+   "time": "2026-12-06T00:58:36.678924+01:00",
+   "text": "Guten Morgen, Sir. Dein Kanal steht bei 2.646 Aufrufen, heute kamen 0 dazu. Bis zum Stand von gestern fehlen noch 291. Heute ist 1 Short online gegangen. Stärkstes der letzten Videos: „Yakuza Zero Beats GTA's Crime Story“ mit 29 Aufrufen. Der MSCI World bewegt sich seitwärts: +0,00 % auf 129,68 €."
+  },
+  {
    "time": "2026-12-05T18:54:18.161075+01:00",
    "text": "Guten Abend, Sir. Dein Kanal steht bei 2.646 Aufrufen, heute kamen 484 dazu. Heute sind 3 Shorts online gegangen. Stärkstes der letzten Videos: „Yakuza Zero Beats GTA's Crime Story“ mit 29 Aufrufen. Der MSCI World bewegt sich seitwärts: +0,00 % auf 129,68 €."
   },
@@ -91,17 +95,9 @@
   {
    "time": "2026-11-26T03:25:41.817579+01:00",
    "text": "Guten Morgen, Sir. Dein Kanal steht bei 294 Aufrufen, heute kamen 2 dazu. Bis zum Stand von gestern fehlen noch 7. Heute sind 3 Shorts online gegangen. Stärkstes der letzten Videos: „GTA 6 Alien Egg Cutscene Shock“ mit 8 Aufrufen. Der MSCI World gibt nach: -1,87 % auf 122,24 €."
-  },
-  {
-   "time": "2026-11-25T20:12:21.584718+01:00",
-   "text": "Guten Abend, Sir. Dein Kanal steht bei 292 Aufrufen, heute kamen 19 dazu. Das liegt schon über gestern. Heute sind 3 Shorts online gegangen. Stärkstes der letzten Videos: „GTA 6 Alien Egg Cutscene Shock“ mit 8 Aufrufen. Der MSCI World gibt nach: -1,87 % auf 122,24 €."
   }
  ],
  "views": {
-  "2026-11-22": {
-   "first": 261,
-   "last": 262
-  },
   "2026-11-23": {
    "first": 262,
    "last": 266
@@ -152,6 +148,10 @@
   },
   "2026-12-05": {
    "first": 2355,
+   "last": 2646
+  },
+  "2026-12-06": {
+   "first": 2646,
    "last": 2646
   }
  }
