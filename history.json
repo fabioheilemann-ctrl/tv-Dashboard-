@@ -1,6 +1,10 @@
 {
  "manager": [
   {
+   "time": "2026-12-06T08:18:11.445915+01:00",
+   "text": "Guten Morgen, Sir. Dein Kanal steht bei 2.756 Aufrufen, heute kamen 110 dazu. Bis zum Stand von gestern fehlen noch 181. Heute sind 2 Shorts online gegangen. Stärkstes der letzten Videos: „Yakuza Zero Beats GTA's Crime Story“ mit 32 Aufrufen. Der MSCI World bewegt sich seitwärts: +0,00 % auf 129,68 €."
+  },
+  {
    "time": "2026-12-06T00:58:36.678924+01:00",
    "text": "Guten Morgen, Sir. Dein Kanal steht bei 2.646 Aufrufen, heute kamen 0 dazu. Bis zum Stand von gestern fehlen noch 291. Heute ist 1 Short online gegangen. Stärkstes der letzten Videos: „Yakuza Zero Beats GTA's Crime Story“ mit 29 Aufrufen. Der MSCI World bewegt sich seitwärts: +0,00 % auf 129,68 €."
   },
@@ -91,10 +95,6 @@
   {
    "time": "2026-11-26T12:26:37.351930+01:00",
    "text": "Guten Tag, Sir. Dein Kanal steht bei 295 Aufrufen, heute kamen 3 dazu. Bis zum Stand von gestern fehlen noch 6. Heute sind 3 Shorts online gegangen. Stärkstes der letzten Videos: „GTA 6 Car Keys: Randy's Mission Steps“ mit 59 Aufrufen. Der MSCI World legt zu: +2,69 % auf 125,53 €."
-  },
-  {
-   "time": "2026-11-26T03:25:41.817579+01:00",
-   "text": "Guten Morgen, Sir. Dein Kanal steht bei 294 Aufrufen, heute kamen 2 dazu. Bis zum Stand von gestern fehlen noch 7. Heute sind 3 Shorts online gegangen. Stärkstes der letzten Videos: „GTA 6 Alien Egg Cutscene Shock“ mit 8 Aufrufen. Der MSCI World gibt nach: -1,87 % auf 122,24 €."
   }
  ],
  "views": {
@@ -152,7 +152,7 @@
   },
   "2026-12-06": {
    "first": 2646,
-   "last": 2646
+   "last": 2756
   }
  }
 }
