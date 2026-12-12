@@ -1,6 +1,10 @@
 {
  "manager": [
   {
+   "time": "2026-12-12T22:58:28.007873+01:00",
+   "text": "Guten Abend, Sir. Dein Kanal steht bei 3.651 Aufrufen, heute kamen 229 dazu. Heute sind 5 Shorts online gegangen. Stärkstes der letzten Videos: „GTA 6 Car Tuning: Track vs Off-Road“ mit 100 Aufrufen. Der MSCI World bewegt sich seitwärts: +0,00 % auf 126,64 €."
+  },
+  {
    "time": "2026-12-12T06:45:28.686058+01:00",
    "text": "Guten Morgen, Sir. Dein Kanal steht bei 3.422 Aufrufen, heute kamen 29 dazu. Das liegt schon über gestern. Heute ist noch kein Short online gegangen. Stärkstes der letzten Videos: „GTA 6 Woke Critics Mock Stephen Crowder“ mit 26 Aufrufen. Der MSCI World gibt nach: -0,24 % auf 126,64 €."
   },
@@ -91,17 +95,9 @@
   {
    "time": "2026-12-01T00:38:29.326295+01:00",
    "text": "Guten Morgen, Sir. Dein Kanal steht bei 972 Aufrufen, heute kamen 8 dazu. Bis zum Stand von gestern fehlen noch 8. Heute ist 1 Short online gegangen. Stärkstes der letzten Videos: „GTA 6 Car Keys: Randy's Mission Steps“ mit 654 Aufrufen. Der MSCI World legt zu: +1,18 % auf 128,70 €."
-  },
-  {
-   "time": "2026-11-30T11:31:50.666514+01:00",
-   "text": "Guten Tag, Sir. Dein Kanal steht bei 964 Aufrufen, heute kamen 16 dazu. Bis zum Stand von gestern fehlen noch 36. Heute ist noch kein Short online gegangen. Stärkstes der letzten Videos: „GTA 6 Car Keys: Randy's Mission Steps“ mit 599 Aufrufen. Der MSCI World legt zu: +0,89 % auf 128,33 €."
   }
  ],
  "views": {
-  "2026-11-28": {
-   "first": 706,
-   "last": 896
-  },
   "2026-11-29": {
    "first": 896,
    "last": 948
@@ -153,6 +149,10 @@
   "2026-12-11": {
    "first": 3422,
    "last": 3422
+  },
+  "2026-12-12": {
+   "first": 3651,
+   "last": 3651
   }
  }
 }
