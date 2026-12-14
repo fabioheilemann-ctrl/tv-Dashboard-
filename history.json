@@ -1,6 +1,10 @@
 {
  "manager": [
   {
+   "time": "2026-12-14T17:19:00.616354+01:00",
+   "text": "Guten Tag, Sir. Dein Kanal steht bei 4.146 Aufrufen, heute kamen 342 dazu. Heute sind 5 Shorts online gegangen. Stärkstes der letzten Videos: „GTA 6 Armored Truck Vault Trick“ mit 71 Aufrufen. Der MSCI World bewegt sich seitwärts: -0,05 % auf 126,58 €."
+  },
+  {
    "time": "2026-12-14T02:19:53.674648+01:00",
    "text": "Guten Morgen, Sir. Dein Kanal steht bei 3.925 Aufrufen, heute kamen 121 dazu. Heute sind 2 Shorts online gegangen. Stärkstes der letzten Videos: „GTA 6 Car Tuning: Track vs Off-Road“ mit 116 Aufrufen. Der MSCI World bewegt sich seitwärts: +0,00 % auf 126,64 €."
   },
@@ -91,10 +95,6 @@
   {
    "time": "2026-12-03T17:29:39.591105+01:00",
    "text": "Guten Tag, Sir. Dein Kanal steht bei 1.865 Aufrufen, heute kamen 453 dazu. Heute sind 3 Shorts online gegangen. Stärkstes der letzten Videos: „GTA 6 Infinite Money Glitch Steps“ mit 31 Aufrufen. Der MSCI World legt zu: +0,18 % auf 130,75 €."
-  },
-  {
-   "time": "2026-12-02T14:48:22.974421+01:00",
-   "text": "Guten Tag, Sir. Dein Kanal steht bei 1.412 Aufrufen, heute kamen 362 dazu. Das liegt schon über gestern. Heute sind 3 Shorts online gegangen. Stärkstes der letzten Videos: „GTA 6 Car Keys: Randy's Mission Steps“ mit 1.235 Aufrufen. Der MSCI World legt zu: +0,36 % auf 130,45 €."
   }
  ],
  "views": {
@@ -152,7 +152,7 @@
   },
   "2026-12-14": {
    "first": 3925,
-   "last": 3925
+   "last": 4146
   }
  }
 }
