@@ -1,6 +1,10 @@
 {
  "manager": [
   {
+   "time": "2026-12-17T04:29:13.185717+01:00",
+   "text": "Guten Morgen, Sir. Dein Kanal steht bei 4.453 Aufrufen, heute kamen 0 dazu. Heute ist noch kein Short online gegangen. Stärkstes der letzten Videos: „GTA 6: Dan Houser's Studio Leaves Rockstar Behind“ mit 137 Aufrufen. Der MSCI World gibt nach: -0,23 % auf 124,05 €."
+  },
+  {
    "time": "2026-12-17T00:32:24.738888+01:00",
    "text": "Guten Morgen, Sir. Dein Kanal steht bei 4.423 Aufrufen, heute kamen 0 dazu. Heute ist noch kein Short online gegangen. Stärkstes der letzten Videos: „GTA 6: Dan Houser's Studio Leaves Rockstar Behind“ mit 133 Aufrufen. Der MSCI World gibt nach: -0,23 % auf 124,05 €."
   },
@@ -91,10 +95,6 @@
   {
    "time": "2026-12-05T18:54:18.161075+01:00",
    "text": "Guten Abend, Sir. Dein Kanal steht bei 2.646 Aufrufen, heute kamen 484 dazu. Heute sind 3 Shorts online gegangen. Stärkstes der letzten Videos: „Yakuza Zero Beats GTA's Crime Story“ mit 29 Aufrufen. Der MSCI World bewegt sich seitwärts: +0,00 % auf 129,68 €."
-  },
-  {
-   "time": "2026-12-05T09:57:02.426406+01:00",
-   "text": "Guten Morgen, Sir. Dein Kanal steht bei 2.514 Aufrufen, heute kamen 352 dazu. Heute sind 2 Shorts online gegangen. Stärkstes der letzten Videos: „GTA 6 Infinite Money Glitch Steps“ mit 31 Aufrufen. Der MSCI World gibt nach: -0,98 % auf 129,68 €."
   }
  ],
  "views": {
@@ -152,7 +152,7 @@
   },
   "2026-12-17": {
    "first": 4423,
-   "last": 4423
+   "last": 4453
   }
  }
 }
