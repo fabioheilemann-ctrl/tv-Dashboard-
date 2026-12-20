@@ -1,6 +1,10 @@
 {
  "manager": [
   {
+   "time": "2026-12-20T13:48:42.906663+01:00",
+   "text": "Guten Tag, Sir. Dein Kanal steht bei 4.716 Aufrufen, heute kamen 50 dazu. Das liegt schon über gestern. Heute ist noch kein Short online gegangen. Stärkstes der letzten Videos: „GTA 6 Hot Rod Locations You Missed“ mit 60 Aufrufen. Der MSCI World legt zu: +1,92 % auf 130,16 €."
+  },
+  {
    "time": "2026-12-20T07:08:11.206789+01:00",
    "text": "Guten Morgen, Sir. Dein Kanal steht bei 4.666 Aufrufen, heute kamen 0 dazu. Bis zum Stand von gestern fehlen noch 33. Heute ist noch kein Short online gegangen. Stärkstes der letzten Videos: „GTA 6 Hot Rod Locations You Missed“ mit 60 Aufrufen. Der MSCI World legt zu: +1,92 % auf 130,16 €."
   },
@@ -91,10 +95,6 @@
   {
    "time": "2026-12-13T10:35:45.673144+01:00",
    "text": "Guten Morgen, Sir. Dein Kanal steht bei 3.804 Aufrufen, heute kamen 153 dazu. Heute sind 2 Shorts online gegangen. Stärkstes der letzten Videos: „GTA 6 Car Tuning: Track vs Off-Road“ mit 119 Aufrufen. Der MSCI World bewegt sich seitwärts: +0,00 % auf 126,64 €."
-  },
-  {
-   "time": "2026-12-12T22:58:28.007873+01:00",
-   "text": "Guten Abend, Sir. Dein Kanal steht bei 3.651 Aufrufen, heute kamen 229 dazu. Heute sind 5 Shorts online gegangen. Stärkstes der letzten Videos: „GTA 6 Car Tuning: Track vs Off-Road“ mit 100 Aufrufen. Der MSCI World bewegt sich seitwärts: +0,00 % auf 126,64 €."
   }
  ],
  "views": {
@@ -152,7 +152,7 @@
   },
   "2026-12-20": {
    "first": 4666,
-   "last": 4666
+   "last": 4716
   }
  }
 }
