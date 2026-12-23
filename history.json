@@ -1,6 +1,10 @@
 {
  "manager": [
   {
+   "time": "2026-12-23T16:08:58.175043+01:00",
+   "text": "Guten Tag, Sir. Dein Kanal steht bei 5.006 Aufrufen, heute kamen 24 dazu. Bis zum Stand von gestern fehlen noch 20. Heute ist noch kein Short online gegangen. Stärkstes der letzten Videos: „GTA 6: Lucia's Hidden Prologue Pistol“ mit 80 Aufrufen. Der MSCI World legt zu: +0,93 % auf 131,48 €."
+  },
+  {
    "time": "2026-12-23T08:07:18.559341+01:00",
    "text": "Guten Morgen, Sir. Dein Kanal steht bei 4.982 Aufrufen, heute kamen 0 dazu. Bis zum Stand von gestern fehlen noch 44. Heute ist noch kein Short online gegangen. Stärkstes der letzten Videos: „GTA 6: Lucia's Hidden Prologue Pistol“ mit 80 Aufrufen. Der MSCI World legt zu: +2,01 % auf 130,28 €."
   },
@@ -91,10 +95,6 @@
   {
    "time": "2026-12-18T07:27:53.900907+01:00",
    "text": "Guten Morgen, Sir. Dein Kanal steht bei 4.561 Aufrufen, heute kamen 0 dazu. Bis zum Stand von gestern fehlen noch 138. Heute ist noch kein Short online gegangen. Stärkstes der letzten Videos: „GTA 6: Dan Houser's Studio Leaves Rockstar Behind“ mit 143 Aufrufen. Der MSCI World legt zu: +2,95 % auf 127,70 €."
-  },
-  {
-   "time": "2026-12-18T01:57:45.615351+01:00",
-   "text": "Guten Morgen, Sir. Dein Kanal steht bei 4.561 Aufrufen, heute kamen 0 dazu. Bis zum Stand von gestern fehlen noch 138. Heute ist noch kein Short online gegangen. Stärkstes der letzten Videos: „GTA 6: Dan Houser's Studio Leaves Rockstar Behind“ mit 143 Aufrufen. Der MSCI World legt zu: +2,95 % auf 127,70 €."
   }
  ],
  "views": {
@@ -152,7 +152,7 @@
   },
   "2026-12-23": {
    "first": 4982,
-   "last": 4982
+   "last": 5006
   }
  }
 }
