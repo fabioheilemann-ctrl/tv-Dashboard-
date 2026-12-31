@@ -1,6 +1,10 @@
 {
  "manager": [
   {
+   "time": "2026-12-31T19:08:58.413820+01:00",
+   "text": "Guten Abend, Sir. Dein Kanal steht bei 5.281 Aufrufen, heute kamen 35 dazu. Das liegt schon über gestern. Heute ist noch kein Short online gegangen. Stärkstes der letzten Videos: „GTA 6: Lucia's Hidden Prologue Pistol“ mit 82 Aufrufen. Der MSCI World bewegt sich seitwärts: +0,00 % auf 133,38 €."
+  },
+  {
    "time": "2026-12-31T11:36:13.025442+01:00",
    "text": "Guten Tag, Sir. Dein Kanal steht bei 5.269 Aufrufen, heute kamen 23 dazu. Bis zum Stand von gestern fehlen noch 2. Heute ist noch kein Short online gegangen. Stärkstes der letzten Videos: „GTA 6: Lucia's Hidden Prologue Pistol“ mit 82 Aufrufen. Der MSCI World bewegt sich seitwärts: +0,00 % auf 133,38 €."
   },
@@ -91,10 +95,6 @@
   {
    "time": "2026-12-25T17:28:32.513737+01:00",
    "text": "Guten Tag, Sir. Dein Kanal steht bei 5.121 Aufrufen, heute kamen 31 dazu. Bis zum Stand von gestern fehlen noch 12. Heute ist noch kein Short online gegangen. Stärkstes der letzten Videos: „GTA 6: Lucia's Hidden Prologue Pistol“ mit 80 Aufrufen. Der MSCI World bewegt sich seitwärts: +0,00 % auf 131,24 €."
-  },
-  {
-   "time": "2026-12-25T09:53:53.455227+01:00",
-   "text": "Guten Morgen, Sir. Dein Kanal steht bei 5.109 Aufrufen, heute kamen 19 dazu. Bis zum Stand von gestern fehlen noch 24. Heute ist noch kein Short online gegangen. Stärkstes der letzten Videos: „GTA 6: Lucia's Hidden Prologue Pistol“ mit 80 Aufrufen. Der MSCI World bewegt sich seitwärts: +0,00 % auf 131,24 €."
   }
  ],
  "views": {
@@ -152,7 +152,7 @@
   },
   "2026-12-31": {
    "first": 5246,
-   "last": 5269
+   "last": 5281
   }
  }
 }
